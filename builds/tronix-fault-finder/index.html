@@ -155,7 +155,6 @@ function toTop() { window.scrollTo({top: 0, behavior: "smooth"}); }
 function showExample(id, scroll) {
   const r = DATA.results.find(x => x.id === id);
   if (!r) return;
-  history.replaceState(null, "", "#" + id);
   document.querySelectorAll(".ex").forEach(b => b.classList.toggle("on", b.dataset.id === id));
   $("compose").classList.add("hide");
   render(r);
@@ -172,7 +171,6 @@ function choose(file) {
   $("result").innerHTML = ""; $("intro").classList.add("hide");
   $("compose").classList.remove("hide");
   document.querySelectorAll(".ex").forEach(b => b.classList.remove("on"));
-  history.replaceState(null, "", location.pathname);
   toTop();
 }
 $("camera").onchange = e => { choose(e.target.files[0]); e.target.value = ""; };
@@ -203,7 +201,6 @@ $("strip").innerHTML = DATA.results.map(r =>
   `<button class="ex" data-id="${r.id}"><img src="${esc(r.photo)}" alt="${esc(r.label)}" loading="lazy"><span>${esc(r.label)}</span></button>`).join("");
 document.querySelectorAll(".ex").forEach(b => b.onclick = () => showExample(b.dataset.id, true));
 $("library").textContent = `Searches ${DATA.library.docs} manuals, service sheets and support pages from ${DATA.library.brands.join(", ")} (${DATA.library.passages} pages and sections). Source links open the manufacturer's own copy.`;
-if (location.hash) showExample(location.hash.slice(1), false);
 </script>
 </body>
 </html>
