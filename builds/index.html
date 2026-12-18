@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Builds · Ben Bethell</title>
+  <meta name="description" content="Agents and AI tools built by Ben Bethell.">
+  <link rel="stylesheet" href="../style.css?v=9">
+  <style>
+    .builds { display: grid; grid-template-columns: 1fr; gap: 40px; }
+    .build-img { display: block; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+    .build-img img { display: block; width: 100%; height: auto; }
+    .build h3 { margin: 14px 0 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="intro">
+        <div>
+          <h1><a href="../" style="border:0;color:inherit">Ben Bethell</a></h1>
+          <p class="tagline">Builds · agents and AI tools</p>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <div class="builds">
+        <article class="build">
+          <a href="inbox-triage/#email-002" class="build-img"><img src="images/inbox-triage.jpg" alt="Inbox triage review screen: a list of customer emails tagged by urgency and type, with one email open beside the agent's reasons and its draft reply" width="1600" height="1000"></a>
+          <h3><a href="inbox-triage/#email-002">Inbox triage</a></h3>
+          <p class="meta">Claude Code · Gmail API · Python</p>
+          <p>An agent that reads a customer inbox, sorts each email by type and urgency, and drafts a reply. A person checks the draft and approves it. Nothing is sent automatically.</p>
+          <p>Tested on 30 made-up broadband customer emails: 30 out of 30 sorted into the right category.</p>
+          <p class="links"><a href="inbox-triage/#email-002">Try the demo</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
